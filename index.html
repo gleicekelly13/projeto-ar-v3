@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo PlanetAR - Esfera + Texto</title>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://cdn.rawgit.com/jeromeetienne/AR.js/2.2.1/aframe/build/aframe-ar.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!--Cena com AR-->
+    <a-scene vr-mode-ui="enabled: false" arjs>
+
+        <!--Marcador Hiro-->
+        <a-marker preset="hiro">
+
+            <!--Luz-->
+            <a-light type="ambient" color="#ffffff"></a-light>
+
+            <!--Esfera azul-->
+            <a-sphere position="0 0.3 0" radius="0.2" color="blue"></a-sphere>
+
+            <!--Texto flutuante-->
+            <a-text value="Olá, RA" position="-0.3 0.8 0" color="yellow"></a-text>
+        </a-marker>
+
+        <!--Câmera-->
+        <a-entity camera></a-entity>
+    </a-scene>
+</body>
+</html>
